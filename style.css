@@ -1,0 +1,27 @@
+.a{
+    text-align: center;
+background-color: black;
+}
+div{
+text-align: center;
+background-color: white;
+width: 430px;
+height: 650px;
+padding-right: 0px;
+border-radius: 25px;
+padding-top: 10px;
+padding-right: 0px;
+padding-left: 0px;
+}
+img{
+width: 400px;
+height: 330px;
+border-radius: 25px;
+}
+button {
+    width: 200px;
+    height: 60px;
+    border-radius: 50px;
+    background-color: purple;
+color: white;
+}
